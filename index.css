@@ -1,0 +1,111 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+.page-content img{
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+}
+
+/* AI CHATBOT BUTTON CSS */
+
+.ai-assistant {
+    position: fixed;
+    bottom: 20px;
+    right: 50px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: red;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    font-size: 50px; 
+    color: white;
+    font-weight: bold;
+    z-index: 1001; 
+}
+
+.ai-assistant :hover{
+    background-color: rgb(0, 0, 0);
+    box-shadow: 2px 2px 10px black;
+}
+
+
+
+/* AI CHATBOX CONTAINER */
+.chatbox {
+    position: fixed;
+    bottom: 120px; 
+    right: 50px;
+    width: 400px;
+    height: 450px;
+    background: white;
+    display: none; 
+    flex-direction: column;
+    border: 2px solid #ccc;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.chat-header {
+    background-color: #ff0000; 
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 15px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+.bot-message {
+    background-color: #0000ff; 
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    max-width: 80%;
+    align-self: flex-start;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+.chat-footer {
+    display: flex;
+    border-top: 1px solid #ddd;
+    background: #f9f9f9;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.chat-footer button {
+    padding: 0 15px;
+    background-color: #eee;
+    border: none;
+    border-left: 1px solid #ddd;
+    cursor: pointer;
+    color: #333;
+    font-weight: bold;
+}
+
+.chat-footer button:hover {
+    background-color: #e0e0e0;
+}
